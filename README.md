@@ -21,6 +21,10 @@ La energía de reenvío del póster es una estimación de comunicación bajo el 
 
 ## Código QR
 
-`qr-referencias-dorsal-iot.png` se genera después de verificar la publicación. Su destino es la URL de GitHub Pages indicada arriba. Usar el PNG original con su margen blanco, sin recortar ni superponer elementos. La imagen no utiliza un servicio externo de redirección.
+[Descargar QR de alta resolución](https://jairoch-cmd.github.io/referencias-dorsal-iot/qr-referencias-dorsal-iot.png).
+
+`qr-referencias-dorsal-iot.png` fue generado después de verificar la publicación:2448×2448 píxeles,300dpi,correcciónH y margen blanco adicional de cuatro módulos. Se comprobó su lectura con Apple Vision a resolución completa y480px; ver `qr-verification.json`. Su destino es la URL de GitHub Pages indicada arriba. Usar el PNG original con su margen blanco, sin recortar ni superponer elementos. La imagen no utiliza un servicio externo de redirección.
 
 IEEE Xplore y HAL pueden solicitar verificaciones de acceso. El acceso al texto completo depende de cada editorial.
+
+Para regenerar localmente en macOS: `swift generate_qr.swift qr-referencias-dorsal-iot.png`. No requiere servicios de QR ni dependencias externas.
